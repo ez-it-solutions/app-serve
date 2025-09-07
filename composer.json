@@ -1,0 +1,32 @@
+{
+    "name": "ez-it-solutions/app-serve",
+    "description": "A Laravel command for serving your application on the first available port",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Ez IT Solutions",
+            "email": "info@ez-it-solutions.com"
+        }
+    ],
+    "require": {
+        "php": "^7.3|^8.0"
+    },
+    "require-dev": {
+        "laravel/framework": "^6.0|^7.0|^8.0|^9.0|^10.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ez_IT_Solutions\\AppServe\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Ez_IT_Solutions\\AppServe\\AppServeServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
